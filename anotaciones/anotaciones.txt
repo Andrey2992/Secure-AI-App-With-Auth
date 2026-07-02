@@ -1,0 +1,2 @@
+Basicamente instalamos UV para  para unificar todo en una herremienta 
+y que ayude a reslver problemas como velocidad,consistencias, con uv solucionas el pip,venv,pip-tools etc
